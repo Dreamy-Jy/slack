@@ -3806,18 +3806,6 @@
 		(uuid "4b842925-dbde-4838-bd99-847955f23dbd")
 	)
 	(no_connect
-		(at 104.14 43.18)
-		(uuid "53092262-4fef-45e3-9699-ce7a887c9dda")
-	)
-	(no_connect
-		(at 596.9 43.18)
-		(uuid "565507e4-7a97-4f0a-bb74-6b5aef1ce40c")
-	)
-	(no_connect
-		(at 48.26 43.18)
-		(uuid "5703111d-ac68-485f-a52a-98af9f926511")
-	)
-	(no_connect
 		(at 99.06 53.34)
 		(uuid "629c3905-ed8a-4be8-aaef-9f3293d64a6a")
 	)
@@ -3846,24 +3834,12 @@
 		(uuid "9ef69826-6dba-466d-aa66-56468a4c48fe")
 	)
 	(no_connect
-		(at 624.84 43.18)
-		(uuid "a6ccbe30-8d58-4366-9b93-b5211ae43cb4")
-	)
-	(no_connect
 		(at 617.22 43.18)
 		(uuid "b69b008e-cc90-4e37-bb2f-d1edf676162c")
 	)
 	(no_connect
-		(at 568.96 43.18)
-		(uuid "b95b518e-11b8-4ff2-9ac7-721320abf445")
-	)
-	(no_connect
 		(at 561.34 53.34)
 		(uuid "c186f042-8b68-42c1-8e39-a9c51a3bba1a")
-	)
-	(no_connect
-		(at 76.2 43.18)
-		(uuid "c4d7eba8-c784-4008-9082-d43591f9e986")
 	)
 	(no_connect
 		(at 68.58 43.18)

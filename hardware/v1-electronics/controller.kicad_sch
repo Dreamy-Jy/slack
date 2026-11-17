@@ -5318,6 +5318,7 @@
 		)
 		(pin "40"
 			(uuid "f114a706-f613-47d7-a771-33be42f027d4")
+			(alternate "~{RESET}")
 		)
 		(pin "5"
 			(uuid "581b97d6-d335-4b4c-be2a-58ea038c724b")

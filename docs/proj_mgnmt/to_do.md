@@ -114,3 +114,24 @@ Get determine and document proper trace widths
 Currents on each line - functional diagrams from documentation
 
 Edit the board layout
+
+---
+
+# What I'd do differently
+
+Separate the matrix and logic board into different PCBs
+
+use a keyboard matrix controller IC
+
+Make you're own encoder modules horizontal and vertical encoder modules
+
+Have physical keyboard light dimmer
+
+I will never use a screen on my keyboards, though some people may want that
+
+Use the shorter switches
+add another row to the main body of the components
+
+Use a fuel gauge IC, and a charger IC that does USB-C negotiation (TI)
+
+underside mount a the latches, and LEDS

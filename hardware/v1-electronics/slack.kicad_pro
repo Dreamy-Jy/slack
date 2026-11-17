@@ -730,6 +730,83 @@
         "tuning_profile": ""
       },
       {
+        "clearance": 0.152,
+        "name": "Key_Column",
+        "pcb_color": "rgb(210, 135, 210)",
+        "priority": 14,
+        "schematic_color": "rgb(156, 13, 156)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.152,
+        "name": "Key_Row",
+        "pcb_color": "rgb(45, 240, 255)",
+        "priority": 13,
+        "schematic_color": "rgb(0, 97, 105)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.152,
+        "name": "LED_Anode",
+        "pcb_color": "rgb(240, 195, 15)",
+        "priority": 12,
+        "schematic_color": "rgb(106, 86, 7)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.152,
+        "name": "LED_Blue",
+        "pcb_color": "rgb(90, 180, 255)",
+        "priority": 10,
+        "schematic_color": "rgb(0, 89, 163)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.152,
+        "name": "LED_Green",
+        "pcb_color": "rgb(150, 225, 135)",
+        "priority": 9,
+        "schematic_color": "rgb(24, 101, 8)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.152,
+        "name": "LED_Red",
+        "pcb_color": "rgb(255, 120, 120)",
+        "priority": 8,
+        "schematic_color": "rgb(181, 0, 0)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.152,
+        "name": "LED_White",
+        "pcb_color": "rgb(255, 255, 255)",
+        "priority": 11,
+        "schematic_color": "rgb(88, 88, 88)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
         "bus_width": 12,
         "diff_pair_gap": 0.152,
         "diff_pair_width": 0.26,
@@ -867,6 +944,70 @@
       {
         "netclass": "quarter_amp",
         "pattern": "Net-(IC1-VCC)"
+      },
+      {
+        "netclass": "LED_Red",
+        "pattern": "/LED Matricies/Chip?SinkSwitch3"
+      },
+      {
+        "netclass": "LED_Red",
+        "pattern": "/LED Matricies/Chip?SinkSwitch7"
+      },
+      {
+        "netclass": "LED_Red",
+        "pattern": "/LED Matricies/Chip?SinkSwitch11"
+      },
+      {
+        "netclass": "LED_Green",
+        "pattern": "/LED Matricies/Chip?SinkSwitch2"
+      },
+      {
+        "netclass": "LED_Green",
+        "pattern": "/LED Matricies/Chip?SinkSwitch6"
+      },
+      {
+        "netclass": "LED_Green",
+        "pattern": "/LED Matricies/Chip?SinkSwitch10"
+      },
+      {
+        "netclass": "LED_Blue",
+        "pattern": "/LED Matricies/Chip?SinkSwitch1"
+      },
+      {
+        "netclass": "LED_Blue",
+        "pattern": "/LED Matricies/Chip?SinkSwitch5"
+      },
+      {
+        "netclass": "LED_Blue",
+        "pattern": "/LED Matricies/Chip?SinkSwitch9"
+      },
+      {
+        "netclass": "LED_White",
+        "pattern": "/LED Matricies/Chip?SinkSwitch4"
+      },
+      {
+        "netclass": "LED_White",
+        "pattern": "/LED Matricies/Chip?SinkSwitch8"
+      },
+      {
+        "netclass": "LED_White",
+        "pattern": "/LED Matricies/Chip?SinkSwitch12"
+      },
+      {
+        "netclass": "LED_Anode",
+        "pattern": "/LED Matricies/Chip?CurrentSource*"
+      },
+      {
+        "netclass": "Key_Row",
+        "pattern": "/MCU/Row*"
+      },
+      {
+        "netclass": "Key_Row",
+        "pattern": "Net-(H?-D*-A)"
+      },
+      {
+        "netclass": "Key_Column",
+        "pattern": "/MCU/Column*"
       }
     ]
   },
