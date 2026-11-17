@@ -1,0 +1,32 @@
+# Node 907: input hardware — switches, latches, encoders, scroll-bar parts, keycaps, display idea
+
+Dates: by git, the chosen parts enter the repo 2026-08-21 (PEC11S, EC10E, TC-1109 footprints in the ergogen starter), Aug 25 (SK8707-01-004 footprint), Aug 26 (latch symbols), Aug 27 ("all caps for flexpoint"), Aug 28 (keycaps added), Oct 7 (ALPS, Harwin, Cherry assets). So the selection chats ran roughly Jul–Aug 2026, after the schematic (905) and before the ergogen layout (906); the display chat is dated 2026-10-03. Chat dates were lost when the chats were moved.
+Previous: 908. Next: 906.
+Chats: A15–A21 in `other/read-notes.md`, all read fully.
+
+## What this work was
+
+Picking the physical input parts for an ultra-low-profile keyboard built on Cherry MX6C-K3NB (MX ULP) switches, with JLCPCB assembly as the sourcing constraint, plus the first look at a status-bar display.
+
+## Decisions (Jordane's) and why
+
+1. **Clickable encoders: Bourns PEC11S-929K-S0015.** Requirements: click, detents, metal knob, through-hole preferred, as close to keycap height as possible, JLCPCB PCBA. The ALPS EC09E1524418 has a smaller base but its push-switch versions have a 20 mm shaft; the Bourns is ~9.5 mm to the shaft tip but SMD-only and not in LCSC (JLCPCB Global Sourcing). Jordane went with the Bourns; the layout carries 8 of them (RE1–RE8). The ALPS EC05E ring encoder (4.5 mm, needs a custom dial + tact switch) was the only path to true keycap height; not taken. (The EC09E library files are still in the repo; `writting/README.md` says "consider new encoders (EC09E1524418)".)
+2. **Scroll bar encoder: ALPS EC10E1220505** (hollow hex shaft, 24 detents). Its drawing shows a female hex recess 1.73 mm (+0.05/0) across corners, Ø2.98 body: the bar's hex peg is designed by us. The bar needs support at both ends (Alps cautions; a wheel hanging off the encoder tears its pads). Resources: Alps datasheet, the Ploopy mouse, the skroll project (same encoder), M5Stack's Scroll Unit, a swing-base click-wheel patent.
+3. **Scroll bar body: custom aluminium from JLCCNC** rather than a mouse wheel. Turning starts ~$5, no MOQ, anodising available, parts must be > 20 mm long and > Ø4; knurling isn't in their process list (design grooves in, or see the knurl item in the checklist). Print it in resin first at JLC3DP to check the bore fit.
+4. **Click force target: ~250–350 gf effective at the bar** so a resting thumb (~20–50 gf) or a flick (~50–100 gf) never clicks. Effective force = switch force × lever ratio; with the pivot at the encoder and the switch under the far end, pressing mid-bar doubles the switch force. Two click positions are being tried: end-of-lever and middle-of-lever.
+5. **Click switches** (as of these chats): end button **XKB TC-1109-C-E** (4.5×4.5 through-hole, 5.5 mm, 260 gf) — Jordane explicitly decided not to replace it here; middle button XKB TS-1187A-B-A-B (160 gf) → **ALPS SKQGAFE010** (100 gf, lightest in the 5.2×5.2×1.5 family) when the criterion became manufacturer documentation + 3D model. Later history: the end switch became TC-1109-B-D in the FreeCAD model and the middle switch SKQGAKE010 on the board (node 902, mechanical summary).
+6. **Grounding pogo pin: Harwin P70-2300045R** (6.2 free / 4.9 working height, 0.83 N, locating peg, official TraceParts STEP) replacing the Xinyangze YZ85915058P-04 (no official 3D model). Not in JLCPCB's library: hand-solder two after assembly. Harwin's working-height window is what sets the bar's height above the PCB at the pin. Mill-Max 0906-3 (closest height, out of stock) and Adam Tech PH-MVP (tall) were the alternatives.
+   - Criterion shift during this work: from "western brand with English docs" to "has a downloadable 3D CAD model, official or not". JLCPCBA availability stayed a hard requirement; LCSC C-numbers are the reference format.
+7. **Latching switches.** Physical latches only make sense for firmware-independent things (split role, USB vs BLE, hard power-off, bootloader select); smallest true latches are slide switches (ALPS SSSS8, 6.7×4.1×1.9, 10 k cycles). The layout includes ALPS SSSS820201 slide latches and SPEF110100 push latches (SW69–82, SW74–77; node 906). Jordane pushed back when a second answer repeated the first with more words.
+8. **Keycaps: no aftermarket ULP sets exist.** Buy = harvest from donor boards (Corsair K100 Air, Cherry KW X ULP, Mistel Air One, Dell/Alienware modules). Build = start from open models; the board uses the community **mnhttn** cap (fooker: 17.0 × 16.0 mm, 3.33 mm tall, 1.7 mm cavity) and **ulp dactyl** caps. OVT13's caps are Kailh PG1316S, not ULP (but `pseudo-bom.md` names OVT13 as the standard keycap — flagged). Shine-through needs a clear, skin-safe material: JLC3DP 8001 resin is **not** skin-safe (Jordane's correction); Somos WaterShed XC 11122 (USP Class VI) is, or seal-coat with 2K PU, or CNC polycarbonate. Jordane also corrected Claude for under-listing community ULP cap designs (jonboh/ulp-dactyl, Goga64/ULK, SolidHal/btrfld, fooker/mnhttn, pashutk/ULPpad).
+9. **Status-bar display (explored only).** Jordane asked for 3/4/5" bar displays, colour and mono, e-paper allowed, then more mono options, then a standalone breakout, then raw panel + controller, then an SMD-solderable module. Claude's recommendation: a 256×64 SSD1322 PMOLED (3.12", 100.5 × 33.5 mm, 4-wire SPI, 3.3 V, 30-pin 0.5 mm ZIF) on a custom ~30×25 mm castellated sub-PCB carrying the ZIF and passives (7 signals); Winstar WEN025664B (panel with attached PCB) as the off-the-shelf alternative; cheap bar TFTs (ST7701S) need parallel RGB the nRF52840 can't drive, Crystalfontz EVE (BT816) is SPI-only but $52–60. **Jordane chose nothing, named no placement, and never said defer or drop**; no display is on the board. `docs/plan.md` lists display modules (and trackpads, haptics, power circuits) as post-revision-one experiments, which fits.
+
+## Facts worth keeping
+
+- Lever classes: switch under the far end with the press in the middle = class-2 lever, effective force doubles; a longer bar reduces the force at the finger (Jordane's challenge, conceded for class 2 in node 904).
+- A 0.3–0.5 mm air gap between axle and plunger was the first insurance against accidental clicks; the refactor later set a nominal 0.1 mm gap (`plain_actuation_gap`).
+- An anodised bar is insulated where it's anodised; leave the pogo-pin track bare.
+
+## Not keyboard
+
+- A tangent on true-wireless-earbud charging connectors (pogo pins in the case, Harwin S70 pads on the bud) lives in A20; not part of this project.
