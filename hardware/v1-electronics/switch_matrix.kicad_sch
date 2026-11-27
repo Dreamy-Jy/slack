@@ -22785,7 +22785,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ALPS Electric:SKQGAKE010"
+		(property "Footprint" "XKB Connection:TC-1109-B-D"
 			(at 93.98 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -22807,7 +22807,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: SKQGAKE010"
+		(property "Description" "part selected: TC-1109-B-D"
 			(at 93.98 307.34 0)
 			(hide yes)
 			(show_name no)
@@ -45111,7 +45111,7 @@
 				)
 			)
 		)
-		(property "Footprint" "XKB Connection:TC-1109-C-E"
+		(property "Footprint" "XKB Connection:TC-1109-B-D"
 			(at 558.8 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -45133,7 +45133,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: TC-1109"
+		(property "Description" "part selected: TC-1109-B-D"
 			(at 558.8 307.34 0)
 			(hide yes)
 			(show_name no)
