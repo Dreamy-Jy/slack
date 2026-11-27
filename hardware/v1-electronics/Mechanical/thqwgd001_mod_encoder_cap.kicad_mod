@@ -1,0 +1,168 @@
+(footprint "thqwgd001_mod_encoder_cap"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Cover over the scroll wheel's EC10E encoder, after the THQWGD001C encoder cap; 2x unplated 1.7 x 5.85 mm slots for the cap's snap-in tabs. Place at the encoder's own position and angle (origin = encoder pin A)")
+	(tags "scrollbar encoder cap mounting")
+	(property "Reference" "REF**"
+		(at 2.5 -5.2 0)
+		(layer "F.SilkS")
+		(uuid "e052b0ae-b0ae-49c7-8f10-c46b72fbfb5c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "thqwgd001_mod_encoder_cap"
+		(at 2.5 3.4 0)
+		(layer "F.Fab")
+		(uuid "a5359c97-22e6-413d-b507-a4819d4ce188")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3059e87e-cad8-4f0c-9d36-ceb59ed28f9a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Cover over the scroll wheel's EC10E encoder, after the THQWGD001C encoder cap; 2x unplated 1.7 x 5.85 mm slots for the cap's snap-in tabs. Place at the encoder's own position and angle (origin = encoder pin A)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2a57f0d8-551b-480e-ab72-d542d3e8f76f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6 -4)
+		(end -6 1.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f29d3942-9ea4-4fdf-aa31-2e76f4112fe7")
+	)
+	(fp_line
+		(start 11 -4)
+		(end 11 1.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "45cbfc7b-df6f-46c5-801f-ae661fc3b6b5")
+	)
+	(fp_rect
+		(start -6 -4)
+		(end 11 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "30ca0bb5-8fbc-47cd-bfeb-f7ea7c1e4775")
+	)
+	(fp_rect
+		(start -6 -4)
+		(end -4.15 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3002043e-fa5a-40a3-a4b8-fe0ce9607e49")
+	)
+	(fp_rect
+		(start 9.15 -4)
+		(end 11 1.25)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6bdf80d3-2a27-4d28-b76d-ddb720f15824")
+	)
+	(fp_rect
+		(start -6.25 -4.25)
+		(end -4.9 2.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "3c2ce609-f47d-4906-9a11-b31d14a9f455")
+	)
+	(fp_rect
+		(start 9.9 -4.25)
+		(end 11.25 2.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c4e4f5ef-33fc-43b5-bc14-fa6d55086fd2")
+	)
+	(fp_rect
+		(start -6.35 -4.525)
+		(end -3.65 2.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "91d4cfec-11a6-4eff-bec2-cedc56055a50")
+	)
+	(fp_rect
+		(start 8.65 -4.525)
+		(end 11.35 2.325)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "0fe2efa5-6ae6-4dac-abbc-e2749004ead7")
+	)
+	(pad "" np_thru_hole oval
+		(at -5 -1.1)
+		(size 1.7 5.85)
+		(drill oval 1.7 5.85)
+		(layers "*.Cu" "*.Mask")
+		(uuid "aa2d49d5-ec88-4468-8a0c-bdb0fa52d59e")
+	)
+	(pad "" np_thru_hole oval
+		(at 10 -1.1)
+		(size 1.7 5.85)
+		(drill oval 1.7 5.85)
+		(layers "*.Cu" "*.Mask")
+		(uuid "745cafe5-a918-4896-9207-fc19db8538d9")
+	)
+	(embedded_fonts no)
+)

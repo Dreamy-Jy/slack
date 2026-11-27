@@ -1,0 +1,161 @@
+(footprint "switch_cap"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Arch cap over the scroll wheel's click switch, after the THQWGD001C button cap; 2x plated 2.2 mm holes for M2 screws, tie to GND")
+	(tags "scrollbar switch cap mounting GND")
+	(property "Reference" "REF**"
+		(at 0 -6.75 180)
+		(layer "F.SilkS")
+		(uuid "bcbd956b-c48b-4dd6-b876-86a1d3423232")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "switch_cap"
+		(at 0 1.4 180)
+		(layer "F.Fab")
+		(uuid "eb35430a-32b6-4452-8f2a-33a721c256ba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bac332bf-53fc-4422-90b9-362de3cbf570")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Arch cap over the scroll wheel's click switch, after the THQWGD001C button cap; 2x plated 2.2 mm holes for M2 screws, tie to GND"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "81bdbfe1-792e-4a90-8295-438c97c6caa7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -8 -5.5)
+		(end -3.7 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "53a5c141-c52d-47fd-97d5-eac777512ea5")
+	)
+	(fp_rect
+		(start 3.7 -5.5)
+		(end 8 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1ed3c441-e15d-4504-abd6-b7097501132a")
+	)
+	(fp_circle
+		(center -5.75 -2.75)
+		(end -3.8 -2.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "259280d3-8356-499c-8984-bc53061731b8")
+	)
+	(fp_circle
+		(center 5.75 -2.75)
+		(end 7.7 -2.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "B.CrtYd")
+		(uuid "15e5d326-2c63-46d9-99a4-7e5c3c42f362")
+	)
+	(fp_rect
+		(start -8.25 -5.75)
+		(end -3.45 0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0cc862bf-308b-41a4-830f-df2cd06d588e")
+	)
+	(fp_rect
+		(start 3.45 -5.75)
+		(end 8.25 0.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8406a6d2-4688-4267-825a-7ad12afab5c5")
+	)
+	(fp_rect
+		(start -8 -5.5)
+		(end -3.7 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f485fa86-764a-4f9d-9953-72014682b943")
+	)
+	(fp_rect
+		(start 3.7 -5.5)
+		(end 8 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a1af1228-7b10-43bf-a724-cf3e1f8766af")
+	)
+	(pad "1" thru_hole circle
+		(at -5.75 -2.75)
+		(size 3.9 3.9)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0e698bf3-b7d3-4bd2-a189-828b722736e9")
+	)
+	(pad "1" thru_hole circle
+		(at 5.75 -2.75)
+		(size 3.9 3.9)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "61b097b5-b078-4e8d-abcf-885433a1283b")
+	)
+	(embedded_fonts no)
+)
