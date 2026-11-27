@@ -3022,6 +3022,10 @@
 		(uuid "9c685f5a-9fb6-4d3c-b8bc-494cdfb9c64a")
 	)
 	(no_connect
+		(at 203.2 45.72)
+		(uuid "db336aa1-8b5f-4c9b-8d00-f80c51961149")
+	)
+	(no_connect
 		(at 177.8 83.82)
 		(uuid "f2631f47-06b4-400a-8f8e-17c563cb2ebe")
 	)
