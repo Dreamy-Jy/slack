@@ -7035,7 +7035,7 @@
 	)
 	(junction
 		(at 360.68 96.52)
-		(diameter 0)
+		(diameter 1.5)
 		(color 0 0 0 0)
 		(uuid "2f4386bf-1f19-4b42-b6cc-1203754dc644")
 	)
@@ -7065,7 +7065,7 @@
 	)
 	(junction
 		(at 304.8 96.52)
-		(diameter 0)
+		(diameter 1.5)
 		(color 0 0 0 0)
 		(uuid "39ae7623-6f07-49aa-98f9-a8f2a94d4dd0")
 	)
@@ -7077,7 +7077,7 @@
 	)
 	(junction
 		(at 299.72 96.52)
-		(diameter 0)
+		(diameter 1.5)
 		(color 0 0 0 0)
 		(uuid "43671036-708e-4356-9145-c025e7b8eeb2")
 	)
@@ -7119,19 +7119,19 @@
 	)
 	(junction
 		(at 309.88 96.52)
-		(diameter 0)
+		(diameter 1.5)
 		(color 0 0 0 0)
 		(uuid "6006e901-4b23-4fc9-9fd6-9e75488be214")
 	)
 	(junction
 		(at 375.92 96.52)
-		(diameter 0)
+		(diameter 1.5)
 		(color 0 0 0 0)
 		(uuid "6518dff6-4299-4258-92bc-386798183b07")
 	)
 	(junction
 		(at 368.3 96.52)
-		(diameter 0)
+		(diameter 1.5)
 		(color 0 0 0 0)
 		(uuid "65c06e10-25aa-4746-b50c-6427c8d4d167")
 	)
@@ -7179,7 +7179,7 @@
 	)
 	(junction
 		(at 312.42 96.52)
-		(diameter 0)
+		(diameter 1.5)
 		(color 0 0 0 0)
 		(uuid "93ce035c-d9ba-46c3-86a2-01dd56dd4896")
 	)
@@ -7197,7 +7197,7 @@
 	)
 	(junction
 		(at 281.94 91.44)
-		(diameter 0)
+		(diameter 1.5)
 		(color 0 0 0 0)
 		(uuid "a12e3367-bfca-45bb-8516-618f456bbaa7")
 	)
@@ -7245,7 +7245,7 @@
 	)
 	(junction
 		(at 393.7 96.52)
-		(diameter 0)
+		(diameter 1.5)
 		(color 0 0 0 0)
 		(uuid "ed795227-a22f-4ff0-a2ec-87e176dd98ee")
 	)
@@ -11839,7 +11839,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_01005_0402Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 307.34 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -22329,7 +22329,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_01005_0402Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 307.34 185.42 0)
 			(hide yes)
 			(show_name no)

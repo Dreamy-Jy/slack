@@ -74,7 +74,7 @@
 		(layer "F.CrtYd")
 		(uuid "dd0306f1-218a-4fbb-9d07-6a3115be0727")
 	)
-	(fp_text user "+"
+	(fp_text user "B+"
 		(at 0 2.6 0)
 		(layer "F.SilkS")
 		(uuid "59ec7d58-68c0-4129-9a37-318180f87f5d")
@@ -85,7 +85,7 @@
 			)
 		)
 	)
-	(fp_text user "T"
+	(fp_text user "T+"
 		(at 4 2.6 0)
 		(layer "F.SilkS")
 		(uuid "ce7648dd-5ee5-4b2e-8c08-354cd08f1d5b")
@@ -96,7 +96,7 @@
 			)
 		)
 	)
-	(fp_text user "T"
+	(fp_text user "T-"
 		(at 8 2.6 0)
 		(layer "F.SilkS")
 		(uuid "acbf2faf-3d30-4841-b486-fb734236587a")
@@ -107,7 +107,7 @@
 			)
 		)
 	)
-	(fp_text user "-"
+	(fp_text user "B-"
 		(at 12 2.6 0)
 		(layer "F.SilkS")
 		(uuid "a19e9ade-c981-4296-9a28-f14d0623c2a8")
