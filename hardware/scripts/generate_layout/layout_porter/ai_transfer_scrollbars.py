@@ -35,7 +35,7 @@ SIDES = {   # Slack encoder: (example encoder, {example part: (Slack reference, 
     }),
     "RE6": ("B1-RE9", {   # right: end click
         "B1-MP": ("", "Mechanical:switched_grounded_scrollcap"),
-        "B1-SW62": ("SW76", "XKB Connection:TC-1109-C-E"),
+        "B1-SW62": ("SW76", "XKB Connection:TC-1109-B-D"),
         "B1-LED62": ("LED76", "Liteon:LTSTFC12WEGBD5A"),
         "B1-D62": ("D76", "Diode_SMD:D_SOD-523"),
     }),

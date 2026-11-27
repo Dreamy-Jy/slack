@@ -114,7 +114,7 @@
 #   I3  Hardware per bar (per the owner's board): the EC10E hollow
 #       through-shaft encoder ({{name}}_A/_B, common on GND) sits at the
 #       bar's OUTER end - shaft on the bar's axis, footprint origin at
-#       +11.3 so the body straddles the bar's end - and the XKB TC-1109-C-E
+#       +11.3 so the body straddles the bar's end - and the XKB TC-1109-B-D
 #       tact switch (C0/C11 x R4 through a diode, J3) sits centred on the INNER end:
 #       press the bar's inner half, the encoder end is the hinge. The top
 #       frame needs a pocket where the encoder pokes past the slot (not
@@ -165,7 +165,7 @@ meta:
     bottom edges form one smooth curve; no keycap comes closer than the
     2.85 mm gap that already exists between the main keys. A 25.4 x 10 mm
     clickable scroll bar (ALPS EC10E1220505 hollow-shaft encoder plus an XKB
-    TC-1109-C-E click) sits across the curve in each fan between t2 and t3,
+    TC-1109-B-D click) sits across the curve in each fan between t2 and t3,
     long axis pointing at the pivot - the encoder sits at the outer end,
     the click under the inner end. The cluster is placed so t3 sits
     directly below the inner-column bottom key, and the fan is as straight
@@ -257,7 +257,7 @@ units:
                          # cluster (t5 ends at -3 * 3.4 - 2 * 3.12 = -16.44)
   fan_radius: 17.28 * ky # pivot distance; 17.28 is the smallest that keeps 2.85 mm gaps at 3.4 deg
 
-  # ---- thumb scroll bars (ALPS EC10E1220505 + XKB TC-1109-C-E click) ------
+  # ---- thumb scroll bars (ALPS EC10E1220505 + XKB TC-1109-B-D click) ------
   # One 25.4 x 10 mm rolling bar per hand, between t2 and t3, its centre on
   # the same circle as the key centres, long axis pointing at the pivot:
   # 10 mm wide along the curve, reaching 4.6 mm past the caps' edges
@@ -775,7 +775,7 @@ pcbs:
           a: '{{name}}_A'
           b: '{{name}}_B'
           c: GND
-      # XKB TC-1109-C-E tact switch under the inner end of each bar, so
+      # XKB TC-1109-B-D tact switch under the inner end of each bar, so
       # pressing the bar clicks (footprints/tc1109.js, 1:1). Wired on the
       # diagonal (pads 1 and 4) so it is safe whichever pin pairs are
       # internally common - verify the pairing before ordering.

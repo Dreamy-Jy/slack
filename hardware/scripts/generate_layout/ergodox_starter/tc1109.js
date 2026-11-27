@@ -1,6 +1,6 @@
-// XKB Connection TC-1109-C-E - 4-pin tact switch, 4.5 mm actuator, used as
+// XKB Connection TC-1109-B-D - 4-pin tact switch, 4.5 mm actuator, used as
 // the click under each thumb scroll bar.
-// 1:1 transcription of the owner's TC-1109-C-E.kicad_mod (KiCad 10 export),
+// 1:1 transcription of the owner's TC-1109-B-D.kicad_mod (KiCad 10 export),
 // with only the board-level bookkeeping removed to match the kicad8 template:
 // the (version/generator) header, the KiCad-10-only tokens
 // (duplicate_pad_numbers_are_jumpers, embedded_fonts), and the two
@@ -26,10 +26,10 @@ module.exports = {
         to: undefined
     },
     body: p => `
-    (footprint "TC-1109-C-E"
+    (footprint "TC-1109-B-D"
         (layer "F.Cu")
         ${p.at /* parametric position */}
-        (property "Value" "TC-1109-C-E"
+        (property "Value" "TC-1109-B-D"
             (at 0 4.5 ${p.r})
             (unlocked yes)
             (layer "F.Fab")

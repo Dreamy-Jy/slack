@@ -36,3 +36,6 @@ mocks/
 
 # uv
 .venv/
+
+hardware/simulations/
+_to_delete/
