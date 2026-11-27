@@ -3415,7 +3415,7 @@
 		)
 		(uuid "fcdb5d51-b714-4104-b4d1-e026022a0ffa")
 	)
-	(label "Column10"
+	(label "Column5"
 		(at 177.8 68.58 180)
 		(effects
 			(font
@@ -3425,7 +3425,7 @@
 		)
 		(uuid "04538a49-4d28-4b1c-b3a5-531d4a30ebb5")
 	)
-	(label "RotaryEncoder_BChannel5"
+	(label "RotaryEncoder_AChannel6"
 		(at 177.8 116.84 180)
 		(effects
 			(font
@@ -3435,7 +3435,7 @@
 		)
 		(uuid "115e7cbf-3f0c-4c05-9dd2-edef2685904c")
 	)
-	(label "RotaryEncoder_AChannel1"
+	(label "RotaryEncoder_BChannel2"
 		(at 218.44 116.84 0)
 		(effects
 			(font
@@ -3445,7 +3445,7 @@
 		)
 		(uuid "13f40ee3-d834-480f-a6df-829281909f3d")
 	)
-	(label "RotaryEncoder_AChannel3"
+	(label "RotaryEncoder_BChannel4"
 		(at 218.44 101.6 0)
 		(effects
 			(font
@@ -3495,7 +3495,7 @@
 		)
 		(uuid "2816def4-5c83-4c66-98a3-62979be6f6f2")
 	)
-	(label "RotaryEncoder_BChannel6"
+	(label "RotaryEncoder_AChannel5"
 		(at 177.8 63.5 180)
 		(effects
 			(font
@@ -3505,7 +3505,7 @@
 		)
 		(uuid "2b0d84de-a281-4931-9b7e-9667c1372186")
 	)
-	(label "Column2"
+	(label "Column13"
 		(at 218.44 96.52 0)
 		(effects
 			(font
@@ -3515,7 +3515,7 @@
 		)
 		(uuid "30ffd347-8a31-4f70-919c-725e82748d0a")
 	)
-	(label "Column13"
+	(label "Column2"
 		(at 177.8 60.96 180)
 		(effects
 			(font
@@ -3525,7 +3525,7 @@
 		)
 		(uuid "32c7ef34-69b2-42a6-9d8d-b92d733d75a1")
 	)
-	(label "Column11"
+	(label "Column4"
 		(at 177.8 58.42 180)
 		(effects
 			(font
@@ -3545,7 +3545,7 @@
 		)
 		(uuid "3a536714-6373-4744-b48c-18ec33b99525")
 	)
-	(label "Column4"
+	(label "Column11"
 		(at 218.44 81.28 0)
 		(effects
 			(font
@@ -3575,7 +3575,7 @@
 		)
 		(uuid "42d51bd6-9671-4e60-83df-acf047ce520c")
 	)
-	(label "RotaryEncoder_AChannel2"
+	(label "RotaryEncoder_BChannel1"
 		(at 177.8 121.92 180)
 		(effects
 			(font
@@ -3595,7 +3595,7 @@
 		)
 		(uuid "4e94d7bb-0da1-416d-ad8c-03aefd2e653b")
 	)
-	(label "Column14"
+	(label "Column1"
 		(at 177.8 71.12 180)
 		(effects
 			(font
@@ -3615,7 +3615,7 @@
 		)
 		(uuid "573f3a95-8010-4e4a-825b-3a6dfbc9b6ea")
 	)
-	(label "Column7"
+	(label "Column8"
 		(at 218.44 106.68 0)
 		(effects
 			(font
@@ -3645,7 +3645,7 @@
 		)
 		(uuid "5f4e20b9-68fb-4249-b660-714d6831cbfa")
 	)
-	(label "RotaryEncoder_AChannel4"
+	(label "RotaryEncoder_BChannel3"
 		(at 177.8 127 180)
 		(effects
 			(font
@@ -3655,7 +3655,7 @@
 		)
 		(uuid "63021774-61f6-4396-be87-22d5bd6f91da")
 	)
-	(label "Column12"
+	(label "Column3"
 		(at 177.8 132.08 180)
 		(effects
 			(font
@@ -3685,7 +3685,7 @@
 		)
 		(uuid "6da9c4a4-463d-44c8-92df-5902dffb0926")
 	)
-	(label "RotaryEncoder_AChannel6"
+	(label "RotaryEncoder_BChannel5"
 		(at 218.44 63.5 0)
 		(effects
 			(font
@@ -3725,7 +3725,7 @@
 		)
 		(uuid "7c91adfa-5c82-44b2-8158-078ec0babe67")
 	)
-	(label "RotaryEncoder_AChannel5"
+	(label "RotaryEncoder_BChannel6"
 		(at 218.44 124.46 0)
 		(effects
 			(font
@@ -3735,7 +3735,7 @@
 		)
 		(uuid "891f54e1-7a93-4b19-a704-819b69ec521d")
 	)
-	(label "RotaryEncoder_BChannel2"
+	(label "RotaryEncoder_AChannel1"
 		(at 177.8 124.46 180)
 		(effects
 			(font
@@ -3745,7 +3745,7 @@
 		)
 		(uuid "8c2e0157-0312-4539-89a2-1c7ab7fd3e7b")
 	)
-	(label "Column9"
+	(label "Column6"
 		(at 218.44 111.76 0)
 		(effects
 			(font
@@ -3755,7 +3755,7 @@
 		)
 		(uuid "8fb3a07c-92a6-49fb-8c7d-01e3b6c860ed")
 	)
-	(label "RotaryEncoder_BChannel3"
+	(label "RotaryEncoder_AChannel4"
 		(at 218.44 99.06 0)
 		(effects
 			(font
@@ -3785,7 +3785,7 @@
 		)
 		(uuid "9ae2b923-e712-4269-8bb3-dd87af74279c")
 	)
-	(label "Column1"
+	(label "Column14"
 		(at 218.44 91.44 0)
 		(effects
 			(font
@@ -3795,7 +3795,7 @@
 		)
 		(uuid "a6248aec-2efa-48b0-941e-2a0c2650d84d")
 	)
-	(label "RotaryEncoder_BChannel1"
+	(label "RotaryEncoder_AChannel2"
 		(at 218.44 104.14 0)
 		(effects
 			(font
@@ -3815,7 +3815,7 @@
 		)
 		(uuid "b17a6eb2-b8e9-4b2a-9851-8e3ab52adbcf")
 	)
-	(label "Column5"
+	(label "Column10"
 		(at 218.44 76.2 0)
 		(effects
 			(font
@@ -3835,7 +3835,7 @@
 		)
 		(uuid "c84ba5c7-3798-4382-9799-6b40e420b820")
 	)
-	(label "Column8"
+	(label "Column7"
 		(at 177.8 119.38 180)
 		(effects
 			(font
@@ -3885,7 +3885,7 @@
 		)
 		(uuid "ecf8b65e-ce31-4b94-837c-855d05ee59b9")
 	)
-	(label "Column6"
+	(label "Column9"
 		(at 218.44 78.74 0)
 		(effects
 			(font
@@ -3895,7 +3895,7 @@
 		)
 		(uuid "f36a0ec9-9d0c-4e6d-b462-4d9b2125f7e2")
 	)
-	(label "RotaryEncoder_BChannel4"
+	(label "RotaryEncoder_AChannel3"
 		(at 177.8 129.54 180)
 		(effects
 			(font
@@ -3905,7 +3905,7 @@
 		)
 		(uuid "f4b14dbb-c349-4978-831c-c3e8c779a80d")
 	)
-	(label "Column3"
+	(label "Column12"
 		(at 218.44 93.98 0)
 		(effects
 			(font
@@ -3948,7 +3948,7 @@
 		)
 		(uuid "55487523-31ad-4617-9d05-fba71127d1b0")
 	)
-	(hierarchical_label "LEDMatrix2Shutdown"
+	(hierarchical_label "LEDMatrix1Shutdown"
 		(shape output)
 		(at 218.44 109.22 0)
 		(effects
@@ -3981,7 +3981,7 @@
 		)
 		(uuid "6d06364c-4720-4a86-923c-2e0a8a55cf40")
 	)
-	(hierarchical_label "~{LEDMatrix2Interrupt}"
+	(hierarchical_label "~{LEDMatrix1Interrupt}"
 		(shape input)
 		(at 218.44 127 0)
 		(effects
@@ -4014,7 +4014,7 @@
 		)
 		(uuid "c51e9daa-68a9-4ece-bbb9-c35f0d4e9e18")
 	)
-	(hierarchical_label "LEDMatrix1Shutdown"
+	(hierarchical_label "LEDMatrix2Shutdown"
 		(shape output)
 		(at 218.44 73.66 0)
 		(effects
@@ -4058,7 +4058,7 @@
 		)
 		(uuid "e6eb71b4-4ab1-4e69-84b2-8220bf4da0ee")
 	)
-	(hierarchical_label "~{LEDMatrix1Interrupt}"
+	(hierarchical_label "~{LEDMatrix2Interrupt}"
 		(shape input)
 		(at 218.44 66.04 0)
 		(effects

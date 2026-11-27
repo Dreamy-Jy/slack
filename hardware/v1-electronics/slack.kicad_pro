@@ -1020,7 +1020,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "../v1-mechanics/scrollbars/example_assembly.step",
+      "step": "../brep_slack.xao",
       "vrml": ""
     },
     "page_layout_descr_file": ""
