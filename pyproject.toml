@@ -1,0 +1,17 @@
+[project]
+name = "slack"
+version = "0.1.0"
+description = "Slack split keyboard: hardware scripts, analysis notebooks and simulation"
+authors = [{ name = "Jordane Thomas", email = "thomasjordane7@gmail.com" }]
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "numpy>=2.5.4,<3",
+    "marimo>=0.25.1,<0.26",
+    "jupyterlab>=4.5.7,<5",
+    "kicad-skip>=0.2.5,<0.3",
+    "sexpdata>=1.0.2,<2",
+    "gmsh>=4.15",
+]
+
+[tool.uv]
+package = false

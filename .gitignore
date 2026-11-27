@@ -33,3 +33,6 @@ manufacturability/
 __marimo__/
 
 mocks/
+
+# uv
+.venv/
