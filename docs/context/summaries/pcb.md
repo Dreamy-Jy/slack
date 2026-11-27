@@ -2,7 +2,7 @@
 
 Board: `slack.kicad_pcb`, the Slack keyboard's main PCB (repo github.com/Dreamy-Jy/slack, folder `hardware/v1-electronics`). One unibody board for both hands, one MCU, no split link. Checked 2026-11-05 against the committed file (tip e366ca4 "migrate schematic remove useless components", committed Nov 5), with KiCad 10.0.6 for the rule checks.
 
-**Pending — node 895.** Two scripts delivered on Nov 5 (`ai_remove_bottom_encoders.py`, `ai_shift_references.py`) were not yet in the repo when this was written. Until they are run and committed, the references below are the repo's. What they change is in the last section.
+**Pending — node 895.** Two scripts delivered on Nov 5 (`20261105T1000-schematic+pcb-remove_bottom_encoders.py`, `20261105T1000-schematic+pcb-shift_references.py`) were not yet in the repo when this was written. Until they are run and committed, the references below are the repo's. What they change is in the last section.
 
 ## State
 
@@ -37,7 +37,7 @@ Board: `slack.kicad_pcb`, the Slack keyboard's main PCB (repo github.com/Dreamy-
 
 - Project libraries under `hardware/v1-electronics/`, by maker: `ALPS Electric`, `Alpha & Omega Semiconductor`, `Amass` (with the tight XT30 copy), `Amazon` (trackpoint sensors), `Bourns`, `Cherry`, `Dailywell`, `Diodes Incorporated`, `Dongguan Guangzhu Industrial` (DSIC01LSGET, unused now), `G-Switch. Electronic` (MS-22D28-G020, not on the board), `Harwin`, `LTST-FC12WEGBD-5A`, `Lumissil Microsystems`, `Mechanical` (scroll caps), `Monolithic Power Systems`, `Panasonic`, `ROCPU Switches` (BTSA-L-S-8 with STEP), `STMicroelectronics`, `Sprintek Cap 109`, `Texas Instruments`, `Vishay Intertech`, `XKB Connection` (TC-1109, SS-3235S-L3).
 - `example_scrollbar.kicad_pcb` and `keycaps_test_assembly.kicad_pcb` are `version 20260901` (10.99 nightly only).
-- Board scripts in `scripts/single_use/`, newest first: `ai_mirror_latches_for_switch.py`, `ai_top_encoders_latches_edge.py`, `ai_diode_side_and_centre_leds.py`, `ai_mcu_and_led_patterns.py`, `ai_encoder_filters.py`, `ai_power_lc_layout.py`, `ai_migrate_outline.py` (+ `slack_outline_curves_v2.json`), then the hole and first-outline scripts of node 900. All edit the board as text and expect it as it was on their day; they are records, not tools to re-run. `scripts/layout_support/layout_porter/ai_transfer_scrollbars.py` (`pixi run scrollbar`) is the one that is re-run.
+- Board scripts in `scripts/electronics_migrations/`, newest first: `20261105T0644-pcb-mirror_latches_for_switch.py`, `20261104T1934-pcb-top_encoders_latches_edge.py`, `20261030T1230-pcb-diode_side_and_centre_leds.py`, `20261030T1230-pcb-mcu_and_led_patterns.py`, `20261029T2217-pcb-encoder_filters.py`, `20261026T2217-pcb-power_lc_layout.py`, `20261019T0546-pcb-migrate_outline.py` (+ `slack_outline_curves_v2.json`), then the hole and first-outline scripts of node 900. All edit the board as text and expect it as it was on their day; they are records, not tools to re-run. `scripts/generate_layout/layout_porter/ai_transfer_scrollbars.py` (`uv run python hardware/scripts/generate_layout/layout_porter/ai_transfer_scrollbars.py`) is the one that is re-run.
 
 ## DRC (report of 2026-11-05, repo as committed)
 

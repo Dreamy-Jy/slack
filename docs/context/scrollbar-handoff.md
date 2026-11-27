@@ -14,7 +14,7 @@ The project is `scrollbar.FCStd`, a parametric FreeCAD 1.1.3 model of the clicki
 2. **One lever variant per side on the Slack board:**
    - **Left (RE9):** middle click (Lever class 2, `B2-…`), SKQGAKE010, plain cap.
    - **Right (RE10):** end click (Lever class 3, `B1-…`), TC-1109-C-E, switched cap.
-3. **Transfer done.** `ai_transfer_scrollbars.py` placed all 8 parts on `slack.kicad_pcb` exactly where the example board has them. It's plain Python, run with `pixi run scrollbar`.
+3. **Transfer done.** `ai_transfer_scrollbars.py` placed all 8 parts on `slack.kicad_pcb` exactly where the example board has them. It's plain Python, run with `uv run python hardware/scripts/generate_layout/layout_porter/ai_transfer_scrollbars.py`.
    - It finds the caps by their footprint, because they exist only on the board.
    - It checks each part's pads match the example part's.
    - It needs the Slack board in KiCad 10.0's format and committed in git.
@@ -69,7 +69,7 @@ Since then Jordane changed the front spacer himself: `front_spacer_diameter = ac
 3. **After any change that moves parts or caps:**
    - Run `push_board_to_kicad` and `push_cap_footprints_to_kicad` on the example board. The example board stays in 10.99 format and opens only in the nightly.
    - Copy the cap footprints into `mechanical/`. The transfer script no longer writes them; keep 3.9 mm pads and the 10.0 header.
-   - Re-run `pixi run scrollbar`.
+   - Re-run `uv run python hardware/scripts/generate_layout/layout_porter/ai_transfer_scrollbars.py`.
 
 ## Files the new chat needs
 

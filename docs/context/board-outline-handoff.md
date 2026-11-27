@@ -73,7 +73,7 @@ The rest is for later:
   - Nightlies built after 2026-10-08 can turn 10.99 files back into 10.0 with `kicad-cli pcb downgrade`.
 - **Still in the 10.99 format** (stable can't open them): `example_scrollbar.kicad_pcb`, `keycaps_test_assembly.kicad_pcb` and `.kicad_sch`.
   - The FreeCAD push macros (`push_board_to_kicad`, `push_cap_footprints_to_kicad`) only read 10.99. So the example board stays 10.99 and opens only in the nightly until they're updated.
-- **`ai_transfer_scrollbars.py`** (`pixi run scrollbar`):
+- **`ai_transfer_scrollbars.py`** (`uv run python hardware/scripts/generate_layout/layout_porter/ai_transfer_scrollbars.py`):
   - plain Python;
   - the Slack board must be 10.0, the example board can be 10.0 or 10.99;
   - stops unless `slack.kicad_pcb` is committed in git.

@@ -48,7 +48,7 @@ Gotchas learned the hard way, grouped by tool. Read before scripting or advising
 - A schematic symbol can join pins inside itself (`jumper_pin_groups`): D0 joins pins 1–6 and 3–4, FL1 joins 2–3 and 1–4. A wire-by-wire trace that ignores this splits the USB nets in two. [node 895]
 - A courtyard only governs part-to-part spacing; tracks and vias ignore it. JLCPCB wants 1.0 mm between a QFN and a small passive (0402 to 0402 is 0.15 mm), which a tight courtyard no longer enforces. [E4, node 896]
 - U1's antenna keep-out zones belong to the footprint and list only F.Cu and B.Cu; on the 4-layer board the inner layers need adding by hand. [node 895]
-- The single-use board scripts (`ai_*.py` in `scripts/single_use/`) each expect the board as it was on their day (references, guide outlines on User.3). After the node-895 renumbering the older ones point at the wrong parts; treat them as records. [node 895]
+- The single-use board scripts (`ai_*.py` in `scripts/electronics_migrations/`) each expect the board as it was on their day (references, guide outlines on User.3). After the node-895 renumbering the older ones point at the wrong parts; treat them as records. [node 895]
 
 ## ergogen
 
