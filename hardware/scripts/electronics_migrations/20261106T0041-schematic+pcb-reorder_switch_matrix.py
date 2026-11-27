@@ -267,7 +267,7 @@ assert len(refs) == len(set(refs)), 'two footprints would share a name'
 files[HERE / 'slack.kicad_pcb'] = board
 
 # ------------------------------------------------------------------ 4. the scroll-bar transfer script's table
-porter = HERE.parent / 'scripts' / 'layout_support' / 'layout_porter' / 'ai_transfer_scrollbars.py'
+porter = HERE.parent / 'scripts' / 'generate_layout' / 'layout_porter' / 'ai_transfer_scrollbars.py'
 script = porter.read_text()
 for old, new in [(f'("{kind}{n}"', f'("{kind}{NUMBER[n]}"') for n in (58, 59) for kind in ('SW', 'LED', 'D')]:
     assert script.count(old) == 1, f'{old} is not in {porter.name} exactly once'

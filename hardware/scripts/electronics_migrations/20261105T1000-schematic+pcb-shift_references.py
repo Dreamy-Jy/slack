@@ -126,7 +126,7 @@ board = re.sub(r'\(net "((?:Net|unconnected)-\()((?:SW|D|RE)\d+)(-[^"]*)"\)',
 files[HERE / 'slack.kicad_pcb'] = renumber_channels(board)
 
 # ------------------------------------------------------------------ 3. the scroll-bar transfer script's table
-porter = HERE.parent / 'scripts' / 'layout_support' / 'layout_porter' / 'ai_transfer_scrollbars.py'
+porter = HERE.parent / 'scripts' / 'generate_layout' / 'layout_porter' / 'ai_transfer_scrollbars.py'
 script = porter.read_text()
 for old, new in [('"RE9": (', '"RE5": ('), ('"RE10": (', '"RE6": ('), ('(RE9)', '(RE5)'), ('(RE10)', '(RE6)'),
                  ('("SW62"', '("SW58"'), ('("LED62"', '("LED58"'), ('("D62"', '("D58"'),
