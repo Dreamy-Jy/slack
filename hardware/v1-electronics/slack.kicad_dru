@@ -25,13 +25,6 @@
     (constraint clearance (min 0.127mm)))
 
 # ----------------------------------------------------------------- vias
-# PCBWay 4-layer standard block: hole 0.3, pad 0.45. JLC: 0.15 / 0.25 (0.2 preferred).
-(rule "via hole and diameter"
-    (condition "A.Type == 'Via'")
-    (constraint hole_size (min 0.3mm))
-    (constraint via_diameter (min 0.45mm))
-    (constraint disallow buried_via micro_via))
-
 # JLC: via hole to track 0.2 ; PCBWay: 0.254
 (rule "via hole to track"
     (condition "A.Type == 'Via' && B.Type == 'Track'")
@@ -127,3 +120,11 @@
     (layer outer)
     (condition "A.Type == 'Pad' && (B.Type == 'Text' || B.Type == 'Graphic')")
     (constraint silk_clearance (min 0.15mm)))
+
+# ----------------------------------------------------------------- via size, last so that no rule replaces it
+# PCBWay 4-layer standard block: hole 0.3, pad 0.45. JLC: 0.15 / 0.25 (0.2 preferred).
+(rule "via hole and diameter"
+    (condition "A.Type == 'Via'")
+    (constraint hole_size (min 0.3mm))
+    (constraint via_diameter (min 0.6mm))
+    (constraint disallow buried_via micro_via))

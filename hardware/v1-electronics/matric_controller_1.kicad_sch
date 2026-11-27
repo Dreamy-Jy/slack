@@ -7016,7 +7016,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 27.94 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7038,7 +7038,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: 0603WAF2202T5E"
+		(property "Description" "part selected: 0402WGF2202TCE"
 			(at 27.94 109.22 0)
 			(hide yes)
 			(show_name no)

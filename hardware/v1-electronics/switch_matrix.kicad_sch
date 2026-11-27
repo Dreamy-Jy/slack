@@ -12999,7 +12999,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/SPEF110100/"
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2409302331_ROCPU-Switches-BTSA-L-S-8_C5289958.pdf"
 			(at 472.44 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13010,7 +13010,7 @@
 				)
 			)
 		)
-		(property "Description" "Switch Push Button N.O./N.C. SPDT Square Plunger 1A 14.5VDC Latching PC Pins Bracket Mount/Through Hole Bulk"
+		(property "Description" "part selected: BTSA-L-S-8, latching push button, DPDT, SMD"
 			(at 472.44 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13175,7 +13175,7 @@
 				)
 			)
 		)
-		(property "Height" "14.6"
+		(property "Height" "7.5"
 			(at 496.57 440.64 0)
 			(hide yes)
 			(show_name no)
@@ -13187,7 +13187,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Name" "ALPS Electric"
+		(property "Manufacturer_Name" "ROCPU Switches"
 			(at 496.57 540.64 0)
 			(hide yes)
 			(show_name no)
@@ -13199,56 +13199,8 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "SPEF110100"
+		(property "Manufacturer_Part_Number" "BTSA-L-S-8"
 			(at 496.57 640.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "688-SPEF110100"
-			(at 496.57 740.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Alps-Alpine/SPEF110100?qs=6EGMNY9ZYDRa%252BMhse2Itbg%3D%3D"
-			(at 496.57 840.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "SPEF110100"
-			(at 496.57 940.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/spef110100/alpsalpine.html?utm_currency=USD&region=asia"
-			(at 496.57 1040.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16186,7 +16138,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: 0402B102K500NT"
+		(property "Description" "part selected: 0402B103K500NT"
 			(at 505.46 363.22 0)
 			(hide yes)
 			(show_name no)
@@ -17960,7 +17912,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: 0402B102K500NT"
+		(property "Description" "part selected: 0402B103K500NT"
 			(at 289.56 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -19208,7 +19160,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.helloxkb.com/public/images/pdf/SS-3235S-X.pdf"
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2409302331_ROCPU-Switches-BTSA-L-S-8_C5289958.pdf"
 			(at 528.32 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -19219,7 +19171,7 @@
 				)
 			)
 		)
-		(property "Description" "Toggle switch, vertical two gear,6 pin patch mini horizontal,9x2.6x3.5 handle 4mm"
+		(property "Description" "part selected: BTSA-L-S-8, latching push button, DPDT, SMD"
 			(at 528.32 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -19384,7 +19336,7 @@
 				)
 			)
 		)
-		(property "Height" "7.65"
+		(property "Height" "7.5"
 			(at 554.99 440.64 0)
 			(hide yes)
 			(show_name no)
@@ -19396,7 +19348,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Name" "XKB Connectivity"
+		(property "Manufacturer_Name" "ROCPU Switches"
 			(at 554.99 540.64 0)
 			(hide yes)
 			(show_name no)
@@ -19408,56 +19360,8 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "SS-3235S-L3"
+		(property "Manufacturer_Part_Number" "BTSA-L-S-8"
 			(at 554.99 640.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 554.99 740.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 554.99 840.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 554.99 940.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 554.99 1040.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21107,7 +21011,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: 0402B102K500NT"
+		(property "Description" "part selected: 0402B103K500NT"
 			(at 365.76 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -23618,7 +23522,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/SPEF110100/"
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2409302331_ROCPU-Switches-BTSA-L-S-8_C5289958.pdf"
 			(at 175.26 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -23629,7 +23533,7 @@
 				)
 			)
 		)
-		(property "Description" "Switch Push Button N.O./N.C. SPDT Square Plunger 1A 14.5VDC Latching PC Pins Bracket Mount/Through Hole Bulk"
+		(property "Description" "part selected: BTSA-L-S-8, latching push button, DPDT, SMD"
 			(at 175.26 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -23794,7 +23698,7 @@
 				)
 			)
 		)
-		(property "Height" "14.6"
+		(property "Height" "7.5"
 			(at 199.39 440.64 0)
 			(hide yes)
 			(show_name no)
@@ -23806,7 +23710,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Name" "ALPS Electric"
+		(property "Manufacturer_Name" "ROCPU Switches"
 			(at 199.39 540.64 0)
 			(hide yes)
 			(show_name no)
@@ -23818,56 +23722,8 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "SPEF110100"
+		(property "Manufacturer_Part_Number" "BTSA-L-S-8"
 			(at 199.39 640.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "688-SPEF110100"
-			(at 199.39 740.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Alps-Alpine/SPEF110100?qs=6EGMNY9ZYDRa%252BMhse2Itbg%3D%3D"
-			(at 199.39 840.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "SPEF110100"
-			(at 199.39 940.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/spef110100/alpsalpine.html?utm_currency=USD&region=asia"
-			(at 199.39 1040.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25363,7 +25219,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: 0402B102K500NT"
+		(property "Description" "part selected: 0402B103K500NT"
 			(at 490.22 363.22 0)
 			(hide yes)
 			(show_name no)
@@ -30965,7 +30821,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: 0402B102K500NT"
+		(property "Description" "part selected: 0402B103K500NT"
 			(at 381 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -38590,7 +38446,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/SPEF110100/"
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2409302331_ROCPU-Switches-BTSA-L-S-8_C5289958.pdf"
 			(at 500.38 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -38601,7 +38457,7 @@
 				)
 			)
 		)
-		(property "Description" "Switch Push Button N.O./N.C. SPDT Square Plunger 1A 14.5VDC Latching PC Pins Bracket Mount/Through Hole Bulk"
+		(property "Description" "part selected: BTSA-L-S-8, latching push button, DPDT, SMD"
 			(at 500.38 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -38766,7 +38622,7 @@
 				)
 			)
 		)
-		(property "Height" "14.6"
+		(property "Height" "7.5"
 			(at 524.51 440.64 0)
 			(hide yes)
 			(show_name no)
@@ -38778,7 +38634,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Name" "ALPS Electric"
+		(property "Manufacturer_Name" "ROCPU Switches"
 			(at 524.51 540.64 0)
 			(hide yes)
 			(show_name no)
@@ -38790,56 +38646,8 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "SPEF110100"
+		(property "Manufacturer_Part_Number" "BTSA-L-S-8"
 			(at 524.51 640.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "688-SPEF110100"
-			(at 524.51 740.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Alps-Alpine/SPEF110100?qs=6EGMNY9ZYDRa%252BMhse2Itbg%3D%3D"
-			(at 524.51 840.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "SPEF110100"
-			(at 524.51 940.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/spef110100/alpsalpine.html?utm_currency=USD&region=asia"
-			(at 524.51 1040.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39740,7 +39548,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: 0402B102K500NT"
+		(property "Description" "part selected: 0402B103K500NT"
 			(at 165.1 363.22 0)
 			(hide yes)
 			(show_name no)
@@ -41590,7 +41398,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://tech.alpsalpine.com/e/products/detail/SPEF110100/"
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2409302331_ROCPU-Switches-BTSA-L-S-8_C5289958.pdf"
 			(at 147.32 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -41601,7 +41409,7 @@
 				)
 			)
 		)
-		(property "Description" "Switch Push Button N.O./N.C. SPDT Square Plunger 1A 14.5VDC Latching PC Pins Bracket Mount/Through Hole Bulk"
+		(property "Description" "part selected: BTSA-L-S-8, latching push button, DPDT, SMD"
 			(at 147.32 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -41766,7 +41574,7 @@
 				)
 			)
 		)
-		(property "Height" "14.6"
+		(property "Height" "7.5"
 			(at 171.45 440.64 0)
 			(hide yes)
 			(show_name no)
@@ -41778,7 +41586,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Name" "ALPS Electric"
+		(property "Manufacturer_Name" "ROCPU Switches"
 			(at 171.45 540.64 0)
 			(hide yes)
 			(show_name no)
@@ -41790,56 +41598,8 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "SPEF110100"
+		(property "Manufacturer_Part_Number" "BTSA-L-S-8"
 			(at 171.45 640.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "688-SPEF110100"
-			(at 171.45 740.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Alps-Alpine/SPEF110100?qs=6EGMNY9ZYDRa%252BMhse2Itbg%3D%3D"
-			(at 171.45 840.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "SPEF110100"
-			(at 171.45 940.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/spef110100/alpsalpine.html?utm_currency=USD&region=asia"
-			(at 171.45 1040.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47155,7 +46915,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.helloxkb.com/public/images/pdf/SS-3235S-X.pdf"
+		(property "Datasheet" "https://lcsc.com/datasheet/lcsc_datasheet_2409302331_ROCPU-Switches-BTSA-L-S-8_C5289958.pdf"
 			(at 119.38 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -47166,7 +46926,7 @@
 				)
 			)
 		)
-		(property "Description" "Toggle switch, vertical two gear,6 pin patch mini horizontal,9x2.6x3.5 handle 4mm"
+		(property "Description" "part selected: BTSA-L-S-8, latching push button, DPDT, SMD"
 			(at 119.38 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -47331,7 +47091,7 @@
 				)
 			)
 		)
-		(property "Height" "7.65"
+		(property "Height" "7.5"
 			(at 146.05 440.64 0)
 			(hide yes)
 			(show_name no)
@@ -47343,7 +47103,7 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Name" "XKB Connectivity"
+		(property "Manufacturer_Name" "ROCPU Switches"
 			(at 146.05 540.64 0)
 			(hide yes)
 			(show_name no)
@@ -47355,56 +47115,8 @@
 				(justify left top)
 			)
 		)
-		(property "Manufacturer_Part_Number" "SS-3235S-L3"
+		(property "Manufacturer_Part_Number" "BTSA-L-S-8"
 			(at 146.05 640.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 146.05 740.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 146.05 840.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 146.05 940.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 146.05 1040.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48681,7 +48393,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: 0402B102K500NT"
+		(property "Description" "part selected: 0402B103K500NT"
 			(at 274.32 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -51758,7 +51470,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: 0402B102K500NT"
+		(property "Description" "part selected: 0402B103K500NT"
 			(at 365.76 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -51994,7 +51706,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: 0402B102K500NT"
+		(property "Description" "part selected: 0402B103K500NT"
 			(at 274.32 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -52564,7 +52276,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: 0402B102K500NT"
+		(property "Description" "part selected: 0402B103K500NT"
 			(at 381 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -55117,7 +54829,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: 0402B102K500NT"
+		(property "Description" "part selected: 0402B103K500NT"
 			(at 289.56 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -56497,7 +56209,7 @@
 				)
 			)
 		)
-		(property "Description" "part selected: 0402B102K500NT"
+		(property "Description" "part selected: 0402B103K500NT"
 			(at 149.86 363.22 0)
 			(hide yes)
 			(show_name no)
