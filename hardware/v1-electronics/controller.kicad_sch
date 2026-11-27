@@ -6,8 +6,8 @@
 	(paper "User" 270 300)
 	(title_block
 		(title "Slack")
-		(date "2026-07-25")
-		(rev "A.0.10")
+		(date "2026-12-27")
+		(rev "A.0.11")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic_MountingPin:Conn_01x03_MountingPin"

@@ -21,4 +21,5 @@
 	(lib (name "G-Switch. Electronic") (type "KiCad") (uri "${KIPRJMOD}/G-Switch. Electronic") (options "") (descr ""))
 	(lib (name "ROCPU Switches") (type "KiCad") (uri "${KIPRJMOD}/ROCPU Switches") (options "") (descr ""))
 	(lib (name "Amass") (type "KiCad") (uri "${KIPRJMOD}/Amass") (options "") (descr ""))
+	(lib (name "Molex") (type "KiCad") (uri "${KIPRJMOD}/Molex") (options "") (descr ""))
 )

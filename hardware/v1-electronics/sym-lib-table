@@ -14,4 +14,5 @@
 	(lib (name "G-Switch Electronic") (type "KiCad") (uri "${KIPRJMOD}/G-Switch. Electronic") (options "") (descr ""))
 	(lib (name "XKB Connection") (type "KiCad") (uri "${KIPRJMOD}/XKB Connection") (options "") (descr ""))
 	(lib (name "ROCPU Switches") (type "KiCad") (uri "${KIPRJMOD}/ROCPU Switches") (options "") (descr ""))
+	(lib (name "Slack") (type "KiCad") (uri "${KIPRJMOD}/Slack/Slack.kicad_sym") (options "") (descr ""))
 )

@@ -63,7 +63,7 @@
 		)
 		(symbol "MP2721GRH-0000-Z_1_1"
 			(rectangle
-				(start -22.86 2.54)
+				(start -22.86 10.16)
 				(end 5.08 -40.64)
 				(stroke
 					(width 0)
@@ -110,7 +110,7 @@
 				)
 			)
 			(pin passive line
-				(at -12.7 5.08 270)
+				(at -12.7 12.7 270)
 				(length 2.54)
 				(name "PMID"
 					(effects
@@ -128,7 +128,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 -7.62 180)
+				(at 7.62 -2.54 180)
 				(length 2.54)
 				(name "SW"
 					(effects
@@ -164,7 +164,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 -10.16 180)
+				(at 7.62 2.54 180)
 				(length 2.54)
 				(name "BST"
 					(effects
@@ -200,7 +200,7 @@
 				)
 			)
 			(pin passive line
-				(at -2.54 5.08 270)
+				(at -2.54 12.7 270)
 				(length 2.54)
 				(name "~{INT}"
 					(effects
@@ -272,7 +272,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 -25.4 180)
+				(at 7.62 -15.24 180)
 				(length 2.54)
 				(name "BATTSNS"
 					(effects
@@ -290,7 +290,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 -12.7 180)
+				(at 7.62 -7.62 180)
 				(length 2.54)
 				(name "SYS"
 					(effects
@@ -308,7 +308,7 @@
 				)
 			)
 			(pin passive line
-				(at 7.62 -22.86 180)
+				(at 7.62 -12.7 180)
 				(length 2.54)
 				(name "BATT"
 					(effects
@@ -326,7 +326,7 @@
 				)
 			)
 			(pin passive line
-				(at -7.62 5.08 270)
+				(at -7.62 12.7 270)
 				(length 2.54)
 				(name "SDA"
 					(effects
@@ -344,7 +344,7 @@
 				)
 			)
 			(pin input clock
-				(at -5.08 5.08 270)
+				(at -5.08 12.7 270)
 				(length 2.54)
 				(name "SCL"
 					(effects
@@ -452,7 +452,7 @@
 				)
 			)
 			(pin no_connect non_logic
-				(at -17.78 5.08 270)
+				(at -17.78 12.7 270)
 				(length 2.54)
 				(name "NC"
 					(effects
