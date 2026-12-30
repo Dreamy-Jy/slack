@@ -201,7 +201,7 @@
 			)
 		)
 		(symbol "MX6C-K3NB_1_1"
-			(pin no_connect non_logic
+			(pin passive line
 				(at -2.54 -7.62 180)
 				(length 0)
 				(name "H"
